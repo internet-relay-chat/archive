@@ -1,0 +1,2 @@
+art/*/stb_image*.h linguist-vendored
+*.pl linguist-language=Perl
